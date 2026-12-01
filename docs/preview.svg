@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <!-- 左列米黄、右列豆沙绿；上排浅色外观、下排深色外观，四格内容一致 -->
+  <g id="sepia-light">
+    <rect x="56" y="32" width="252" height="104" rx="12" fill="#FCF7E8" stroke="#E7DBBF" stroke-width="1.5"/>
+    <line x1="56" y1="58" x2="308" y2="58" stroke="#E7DBBF" stroke-width="1.5"/>
+    <circle cx="72" cy="46" r="3.5" fill="#DED1A6"/>
+    <circle cx="86" cy="46" r="3.5" fill="#E6DBB2"/>
+    <circle cx="100" cy="46" r="3.5" fill="#B0A078"/>
+    <rect x="72" y="70" width="120" height="7" rx="3.5" fill="#E9DFB8"/>
+    <rect x="72" y="85" width="92" height="7" rx="3.5" fill="#DED1A6"/>
+    <rect x="72" y="100" width="104" height="7" rx="3.5" fill="#E9DFB8"/>
+    <rect x="204" y="112" width="88" height="16" rx="8" fill="#F1E7CD" stroke="#E6D6B0" stroke-width="1.5"/>
+  </g>
+  <g id="green-light">
+    <rect x="332" y="32" width="252" height="104" rx="12" fill="#F4F9F1" stroke="#C9D6BF" stroke-width="1.5"/>
+    <line x1="332" y1="58" x2="584" y2="58" stroke="#C9D6BF" stroke-width="1.5"/>
+    <circle cx="348" cy="46" r="3.5" fill="#D5E1C8"/>
+    <circle cx="362" cy="46" r="3.5" fill="#DDE8D2"/>
+    <circle cx="376" cy="46" r="3.5" fill="#A6B795"/>
+    <rect x="348" y="70" width="120" height="7" rx="3.5" fill="#DFE9D4"/>
+    <rect x="348" y="85" width="92" height="7" rx="3.5" fill="#D5E1C8"/>
+    <rect x="348" y="100" width="104" height="7" rx="3.5" fill="#DFE9D4"/>
+    <rect x="480" y="112" width="88" height="16" rx="8" fill="#E3EDD8" stroke="#D6E3C7" stroke-width="1.5"/>
+  </g>
+  <g id="sepia-dark">
+    <rect x="56" y="164" width="252" height="104" rx="12" fill="#231D16" stroke="#3A3227" stroke-width="1.5"/>
+    <line x1="56" y1="190" x2="308" y2="190" stroke="#3A3227" stroke-width="1.5"/>
+    <circle cx="72" cy="178" r="3.5" fill="#45392A"/>
+    <circle cx="86" cy="178" r="3.5" fill="#554733"/>
+    <circle cx="100" cy="178" r="3.5" fill="#96835F"/>
+    <rect x="72" y="202" width="120" height="7" rx="3.5" fill="#3E3527"/>
+    <rect x="72" y="217" width="92" height="7" rx="3.5" fill="#302820"/>
+    <rect x="72" y="232" width="104" height="7" rx="3.5" fill="#3E3527"/>
+    <rect x="204" y="244" width="88" height="16" rx="8" fill="#302820" stroke="#3E3527" stroke-width="1.5"/>
+  </g>
+  <g id="green-dark">
+    <rect x="332" y="164" width="252" height="104" rx="12" fill="#181E13" stroke="#2B3524" stroke-width="1.5"/>
+    <line x1="332" y1="190" x2="584" y2="190" stroke="#2B3524" stroke-width="1.5"/>
+    <circle cx="348" cy="178" r="3.5" fill="#3F4C35"/>
+    <circle cx="362" cy="178" r="3.5" fill="#4F5F43"/>
+    <circle cx="376" cy="178" r="3.5" fill="#8DA17C"/>
+    <rect x="348" y="202" width="120" height="7" rx="3.5" fill="#343F2B"/>
+    <rect x="348" y="217" width="92" height="7" rx="3.5" fill="#2B3524"/>
+    <rect x="348" y="232" width="104" height="7" rx="3.5" fill="#343F2B"/>
+    <rect x="480" y="244" width="88" height="16" rx="8" fill="#2A3323" stroke="#38422F" stroke-width="1.5"/>
+  </g>
+</svg>

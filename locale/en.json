@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Eye-care tint",
+    "description": "Eye-care tint: layers a warm-paper or soft-green tone over the Web GUI. Pick it in Settings > General > Eye-care tint; both tones cover light and dark without changing the Appearance choice. Remembered per browser, and turning the bundle off restores the defaults. Code syntax colors keep their own palette.",
+    "detail": "docs/DETAIL.md"
+  }
+}
