@@ -1,5 +1,7 @@
 # Eye-care tint
 
+![Warm paper and soft green, light and dark](assets/preview.png)
+
 Adds two eye-care color tones to the DeepSeek Harness Web GUI on top of the built-in light and dark appearance:
 
 - **Warm paper (米黄)** — a warm, low-saturation paper palette.
