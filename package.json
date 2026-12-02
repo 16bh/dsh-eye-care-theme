@@ -1,6 +1,6 @@
 {
   "name": "dsh-eye-care-theme",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "type": "module",
   "description": "Eye-care color themes for the DeepSeek Harness Web GUI: warm paper and soft green palettes layered over the light and dark appearance.",
   "keywords": [
